@@ -1,0 +1,27 @@
+[workspace]
+members = ["."]
+
+[workspace.package]
+edition = "2024"
+license = "CC0-1.0"
+publish = false
+repository = "https://github.com/Musanif-E-Rekhta/merk-rbac"
+version = "0.1.0"
+
+[workspace.dependencies]
+async-trait = { version = "0.1" }
+serde = { version = "1", features = ["derive"] }
+thiserror = { version = "2" }
+
+[package]
+edition.workspace = true
+license.workspace = true
+name = "merk-rbac"
+publish.workspace = true
+repository.workspace = true
+version.workspace = true
+
+[dependencies]
+async-trait.workspace = true
+serde.workspace = true
+thiserror.workspace = true
